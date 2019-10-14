@@ -9,4 +9,8 @@
 
 * $ ionic serve
 
+#Usuario
+ teste@teste.com
+senha: testeteste
+
 
