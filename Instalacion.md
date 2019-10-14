@@ -5,8 +5,8 @@
 
 # Rodando
 
-* npm i   primeira vez
+* $ npm i  
 
-* ionic serve
+* $ ionic serve
 
 
